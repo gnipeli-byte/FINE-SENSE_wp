@@ -35,15 +35,15 @@
         aria-roledescription="スライドショー"
       >
         <picture class="hero-slide is-active">
-          <source media="(max-width: 768px)" srcset="<?php echo get_theme_file_uri( 'assets/pexels-cutting-hair_Nataliya Vaitkevich-sp.webp' ); ?>" type="image/webp" />
-          <source srcset="<?php echo get_theme_file_uri( 'assets/pexels-cutting-hair_Nataliya Vaitkevich-pc.webp' ); ?>" type="image/webp" />
-          <img src="<?php echo get_theme_file_uri( 'assets/pexels-cutting-hair_Nataliya Vaitkevich-pc.jpg' ); ?>" width="1920" height="1432" alt="髪の毛先を丁寧にカットする手元" loading="eager" decoding="async" fetchpriority="high" />
+          <source media="(max-width: 768px)" srcset="<?php echo get_theme_file_uri( 'assets/pexels-cutting-hair_Nataliya-Vaitkevich-sp.webp' ); ?>" type="image/webp" />
+          <source srcset="<?php echo get_theme_file_uri( 'assets/pexels-cutting-hair_Nataliya-Vaitkevich-pc.webp' ); ?>" type="image/webp" />
+          <img src="<?php echo get_theme_file_uri( 'assets/pexels-cutting-hair_Nataliya-Vaitkevich-pc.jpg' ); ?>" width="1920" height="1432" alt="髪の毛先を丁寧にカットする手元" loading="eager" decoding="async" fetchpriority="high" />
         </picture>
         <template class="hero-slide-template">
           <picture class="hero-slide" aria-hidden="true">
-            <source media="(max-width: 768px)" srcset="<?php echo get_theme_file_uri( 'assets/pexels-promenade_Neriman Ozaydin-sp.webp' ); ?>" type="image/webp" />
-            <source srcset="<?php echo get_theme_file_uri( 'assets/pexels-promenade_Neriman Ozaydin-pc.webp' ); ?>" type="image/webp" />
-            <img src="<?php echo get_theme_file_uri( 'assets/pexels-promenade_Neriman Ozaydin-pc.jpg' ); ?>" width="1920" height="1279" alt="木漏れ日と影が重なる、緑に囲まれた遊歩道" loading="eager" decoding="async" fetchpriority="low" />
+            <source media="(max-width: 768px)" srcset="<?php echo get_theme_file_uri( 'assets/pexels-promenade_Neriman-Ozaydin-sp.webp' ); ?>" type="image/webp" />
+            <source srcset="<?php echo get_theme_file_uri( 'assets/pexels-promenade_Neriman-Ozaydin-pc.webp' ); ?>" type="image/webp" />
+            <img src="<?php echo get_theme_file_uri( 'assets/pexels-promenade_Neriman-Ozaydin-pc.jpg' ); ?>" width="1920" height="1279" alt="木漏れ日と影が重なる、緑に囲まれた遊歩道" loading="eager" decoding="async" fetchpriority="low" />
           </picture>
         </template>
         <template class="hero-slide-template">
